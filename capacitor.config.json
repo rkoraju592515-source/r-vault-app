@@ -1,0 +1,8 @@
+{
+  "appId": "com.rvault.simulator",
+  "appName": "R Vault",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
